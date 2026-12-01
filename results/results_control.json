@@ -1,0 +1,50 @@
+{
+  "chance": 12.5,
+  "n_seeds": 5,
+  "eps": 0.018603956326842308,
+  "controls": {
+    "random (matched L-inf)": {
+      "mean": 44.3,
+      "sd": 4.4,
+      "snr_db": 24.8,
+      "runs": [
+        51.7,
+        40.0,
+        44.2,
+        42.9,
+        42.5
+      ],
+      "p_vs_clean": 0.042,
+      "p_vs_learned": 0.0006
+    },
+    "random (matched RMS/SNR)": {
+      "mean": 40.4,
+      "sd": 3.8,
+      "snr_db": 20.0,
+      "runs": [
+        43.3,
+        43.3,
+        42.1,
+        38.8,
+        34.6
+      ],
+      "p_vs_clean": 0.0024,
+      "p_vs_learned": 0.0027
+    }
+  },
+  "clean": {
+    "mean": 49.9,
+    "sd": 1.9
+  },
+  "learned": {
+    "mean": 28.9,
+    "sd": 4.6
+  },
+  "attribution": {
+    "total_drop": 21.0,
+    "from_magnitude": 9.5,
+    "from_optimisation": 11.5,
+    "pct_from_optimisation": 55
+  },
+  "verdict": "Optimisation is the dominant cause: it accounts for 55% of the total drop, and the learned perturbation beats matched-SNR random noise significantly (p = 0.0027). Raw noise at this budget is NOT harmless, however - it alone costs 9.5 points, so the correct claim is 'optimisation more than doubles the damage of equal-power noise', not 'noise alone does nothing'."
+}

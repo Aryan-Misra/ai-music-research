@@ -1,0 +1,49 @@
+{
+  "n": 6,
+  "summary": {
+    "original": {
+      "median": 33.6,
+      "sd": 8.5,
+      "in_tune": 33.6,
+      "hnr": 32.7
+    },
+    "overlap": {
+      "median": 31.7,
+      "sd": 10.0,
+      "in_tune": 36.3,
+      "hnr": 25.9
+    },
+    "world": {
+      "median": 11.9,
+      "sd": 3.6,
+      "in_tune": 65.8,
+      "hnr": 39.1
+    },
+    "target": {
+      "median": 8.0,
+      "sd": 2.1,
+      "in_tune": NaN,
+      "hnr": NaN
+    }
+  },
+  "tests": {
+    "overlap": {
+      "diff": -1.9,
+      "p": 0.20811,
+      "realised_pct": 8
+    },
+    "world": {
+      "diff": -21.7,
+      "p": 0.00012,
+      "realised_pct": 85
+    }
+  },
+  "hnr_world_vs_overlap": {
+    "diff": 13.1,
+    "p": 2e-05
+  },
+  "hnr_world_vs_untuned": {
+    "diff": 6.4,
+    "p": 0.00044
+  }
+}

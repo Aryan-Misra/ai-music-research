@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "label": "raw human take",
+      "file": "tuning test.wav",
+      "hnr_db": 37.63,
+      "cpp_db": 17.93,
+      "interharmonic_floor_db": -16.84,
+      "nonharmonic_pct": 6.3
+    },
+    {
+      "label": "Knob 1 (pitch-corrected)",
+      "file": "tuned_natural.wav",
+      "hnr_db": 28.23,
+      "cpp_db": 16.63,
+      "interharmonic_floor_db": -8.99,
+      "nonharmonic_pct": 12.4
+    },
+    {
+      "label": "Knob 2 (my RVC voice model)",
+      "file": "ai_vocal_FINAL.wav",
+      "hnr_db": 38.07,
+      "cpp_db": 17.5,
+      "interharmonic_floor_db": -16.66,
+      "nonharmonic_pct": 11.6
+    }
+  ],
+  "delta_hnr_db": 0.44,
+  "delta_cpp_db": -0.43,
+  "delta_floor_db": 0.18,
+  "verdict": "NOT CONFIRMED by these measures - the audible problem lies elsewhere."
+}

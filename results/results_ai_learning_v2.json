@@ -1,0 +1,33 @@
+{
+  "chance": 12.5,
+  "n_clips": 1598,
+  "results": {
+    "clean": {
+      "snr": null,
+      "acc": 48.3
+    },
+    "harmonydagger_0.03": {
+      "snr": 17.2,
+      "acc": 53.3
+    },
+    "harmonydagger_0.30": {
+      "snr": 9.3,
+      "acc": 48.8
+    },
+    "learned_17.2": {
+      "target_snr": 17.2,
+      "snr": 20.3,
+      "acc": 15.4
+    },
+    "learned_20.0": {
+      "target_snr": 20.0,
+      "snr": 22.8,
+      "acc": 28.3
+    },
+    "learned_25.0": {
+      "target_snr": 25.0,
+      "snr": 27.4,
+      "acc": 26.3
+    }
+  }
+}

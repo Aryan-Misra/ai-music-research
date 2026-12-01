@@ -1,0 +1,48 @@
+{
+  "n": 6,
+  "summary": {
+    "original": {
+      "cents": 33.6,
+      "cents_sd": 8.5,
+      "in_tune": 33.6,
+      "hnr": 32.7
+    },
+    "knob1_world": {
+      "cents": 11.9,
+      "cents_sd": 3.6,
+      "in_tune": 65.8,
+      "hnr": 39.1
+    },
+    "k1_then_k2": {
+      "cents": 12.2,
+      "cents_sd": 4.3,
+      "in_tune": 62.7,
+      "hnr": 36.9
+    },
+    "k2_then_k1": {
+      "cents": 10.5,
+      "cents_sd": 0.6,
+      "in_tune": 67.9,
+      "hnr": 41.7
+    }
+  },
+  "tests": {
+    "k1_then_k2_vs_original_cents": {
+      "diff": -21.4,
+      "p": 6e-05
+    },
+    "k1_then_k2_vs_knob1_world_cents": {
+      "diff": 0.3,
+      "p": 0.36322
+    },
+    "k2_then_k1_vs_original_cents": {
+      "diff": -23.1,
+      "p": 0.00105
+    },
+    "k1_then_k2_vs_original_hnr": {
+      "diff": 4.2,
+      "p": 0.08593
+    }
+  },
+  "verdict": "OVERTURNED. With the resynthesis fixed, the chain Knob1->Knob2 DOES preserve tuning (12.2c vs 33.6c untuned, p = 0.00006) while holding HNR at 36.9 dB. Experiment M's conclusion was an artefact of the broken resynthesis."
+}

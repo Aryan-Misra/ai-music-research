@@ -1,0 +1,44 @@
+{
+  "n_seeds": 5,
+  "epochs": 120,
+  "n_sequences": 1828,
+  "summary": {
+    "do nothing": {
+      "mean": 86.0,
+      "sd": 0.3,
+      "runs": [
+        86.0,
+        86.0,
+        85.8,
+        85.8,
+        86.4
+      ]
+    },
+    "nearest-neighbour": {
+      "mean": 99.7,
+      "sd": 1.4,
+      "runs": [
+        101.7,
+        99.3,
+        97.7,
+        100.0,
+        99.9
+      ],
+      "p_vs_nothing": 2e-05
+    },
+    "LSTM": {
+      "mean": 71.2,
+      "sd": 1.0,
+      "runs": [
+        70.6,
+        71.0,
+        70.5,
+        72.9,
+        70.8
+      ],
+      "p_vs_nn": 0.0,
+      "p_vs_nothing": 1e-05
+    }
+  },
+  "verdict": "The LSTM beats the nearest-neighbour heuristic by 28.5 ms (p = 0.00000) -- the Experiment E result holds across seeds. Nearest-neighbour is significantly WORSE than doing nothing (p = 0.00002) -- the headline claim is confirmed with statistics."
+}

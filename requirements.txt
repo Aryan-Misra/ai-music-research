@@ -1,0 +1,19 @@
+# Core
+numpy
+scipy
+librosa
+soundfile
+matplotlib
+
+# Deep learning (install the CUDA build that matches your GPU, see README)
+torch
+torchaudio
+
+# Vocoder used by the fixed tuning resynthesis
+pyworld
+
+# Quality metric (DNSMOS runs as an ONNX model)
+onnxruntime
+
+# Report generation (tools/)
+python-docx

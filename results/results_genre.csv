@@ -1,0 +1,17 @@
+genre,n,mean_snr,min_snr,mean_dnsmos_cost,all_imperceptible
+Rock,4,26.3,22.9,-0.01,YES
+Electronic,4,25.2,22.3,-0.01,YES
+Experimental,4,21.7,12.9,0.001,NO
+Hip-Hop,4,22.9,17.2,-0.042,NO
+Folk,4,27.2,22.5,-0.009,YES
+Instrumental,4,25.4,19.5,0.001,NO
+Pop,4,24.7,20.5,0.003,YES
+International,4,25.4,16.0,0.001,NO
+Classical,4,26.4,21.1,-0.018,YES
+Old-Time / Historic,4,29.0,27.8,-0.019,YES
+Jazz,4,28.7,27.2,0.001,YES
+Country,4,25.3,13.9,0.011,NO
+Soul-RnB,4,27.2,25.8,0.0,YES
+Spoken,4,29.8,29.2,-0.019,YES
+Blues,4,27.2,24.3,-0.002,YES
+Easy Listening,4,25.9,22.8,0.001,YES

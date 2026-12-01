@@ -1,0 +1,50 @@
+# ---- data (not redistributable, and far too large for git) ----
+datasets/
+*.npz
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+# ---- trained model weights ----
+# The personal voice model is a clone of a real person's voice and is deliberately not published.
+*.pth
+*.pt
+*.onnx
+*.index
+*.ckpt
+
+# ---- environments ----
+env/
+tune-env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# ---- scratch output from experiment runs ----
+multi_tune/
+manual_key/
+world_fix/
+recompose/
+hdtest_in/
+hdtest_out/
+cache_*.npy
+*.log
+
+# ---- other projects that happen to live in the same working folder ----
+harmony-tools/
+reel_variants/
+hand-vocoder/
+jarvis/
+pptx_review*/
+
+# ---- generated documents (rebuild with tools/) ----
+*.docx
+*.pptx
+
+# ---- OS ----
+Thumbs.db
+desktop.ini
+.DS_Store

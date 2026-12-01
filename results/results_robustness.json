@@ -1,0 +1,12 @@
+{
+  "chance": 12.5,
+  "clean": 50.4,
+  "protected": 31.3,
+  "attacks": {
+    "MP3 64 kbps": 32.1,
+    "resample 16k": 34.6,
+    "low-pass 7 kHz": 26.7,
+    "add noise 25 dB": 36.3,
+    "8-bit quantise": 34.6
+  }
+}

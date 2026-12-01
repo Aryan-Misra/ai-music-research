@@ -1,0 +1,29 @@
+[
+  {
+    "version": "1. raw human take",
+    "dnsmos": 3.11,
+    "jitter": 0.99,
+    "shimmer": 6.49,
+    "Q": 0.528,
+    "naturalness": 1.0,
+    "combined": 0.717
+  },
+  {
+    "version": "2. pitch-corrected (Knob 1)",
+    "dnsmos": 3.06,
+    "jitter": 1.02,
+    "shimmer": 6.51,
+    "Q": 0.514,
+    "naturalness": 1.0,
+    "combined": 0.708
+  },
+  {
+    "version": "3. AI voice model (Knob 2)",
+    "dnsmos": 3.13,
+    "jitter": 0.95,
+    "shimmer": 6.82,
+    "Q": 0.532,
+    "naturalness": 1.0,
+    "combined": 0.719
+  }
+]

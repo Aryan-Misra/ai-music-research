@@ -1,0 +1,22 @@
+{
+  "n_clips": 1598,
+  "genres": [
+    "Rock",
+    "Electronic",
+    "Folk",
+    "Hip-Hop",
+    "Jazz",
+    "Classical",
+    "Pop",
+    "International"
+  ],
+  "chance": 12.5,
+  "snr_harmonydagger": 17.2,
+  "snr_learned": 11.5,
+  "eps": 0.08012669787417548,
+  "acc_clean": 49.2,
+  "evasion_harmonydagger": 50.0,
+  "evasion_learned": 100.0,
+  "unlearnable_harmonydagger": 50.4,
+  "unlearnable_learned": 26.7
+}

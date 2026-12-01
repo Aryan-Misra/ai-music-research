@@ -1,0 +1,12 @@
+clip,n_onsets,rmse_corrupted,rmse_nn,rmse_dtw,rmse_mlp
+MIR-1K\MIR-1K\Wavfile\davidson_1_09.wav,26,30.4,0.0,0.0,2.5
+MIR-1K\MIR-1K\Wavfile\Kenshin_5_12.wav,26,37.6,0.0,0.0,2.5
+MIR-1K\MIR-1K\Wavfile\geniusturtle_7_08.wav,11,34.5,0.0,0.0,2.9
+MIR-1K\MIR-1K\UndividedWavfile\ariel_3.wav,205,33.8,0.0,0.0,2.7
+MIR-1K\MIR-1K\Wavfile\stool_5_04.wav,26,33.6,0.0,0.0,2.4
+MIR-1K\MIR-1K\UndividedWavfile\khair_4.wav,214,33.8,0.0,0.0,2.6
+MIR-1K\MIR-1K\Wavfile\fdps_5_03.wav,38,33.1,0.0,0.0,2.5
+MIR-1K\MIR-1K\Wavfile\yifen_3_08.wav,30,35.4,0.0,0.0,2.3
+MIR-1K\MIR-1K\UndividedWavfile\Kenshin_4.wav,193,33.9,0.0,0.0,2.6
+MIR-1K\MIR-1K\Wavfile\leon_8_02.wav,21,31.1,0.0,0.0,2.7
+MIR-1K\MIR-1K\Wavfile\amy_4_10.wav,34,36.1,0.0,0.0,2.8

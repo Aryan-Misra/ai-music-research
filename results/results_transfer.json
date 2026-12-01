@@ -1,0 +1,21 @@
+{
+  "chance": 12.5,
+  "snr": 22.8,
+  "results": {
+    "CNN-A (attacked)": {
+      "clean": 52.1,
+      "protected": 29.6,
+      "drop": 22.5
+    },
+    "CNN-B (unseen)": {
+      "clean": 39.2,
+      "protected": 27.1,
+      "drop": 12.1
+    },
+    "CRNN (unseen)": {
+      "clean": 57.9,
+      "protected": 35.8,
+      "drop": 22.1
+    }
+  }
+}
