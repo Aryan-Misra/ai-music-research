@@ -7,7 +7,7 @@ report is reproducible from source.
 |---|---|
 | `build_docx.py` | `FINAL_REPORT.docx` with tables and embedded figures. Takes a filename argument |
 | `build_html.py` | Self-contained HTML, figures embedded as base64, two-level contents |
-| `build_2page.py` | The two-page meeting cheat sheet, with print CSS tuned to land on exactly 2 pages |
+| `build_2page.py` | Condensed HTML with print CSS tuned to land on exactly two pages |
 | `merge_all.py` | Combines report + cheat sheet + lab notebook into one document |
 
 ```bash
